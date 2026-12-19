@@ -1,0 +1,123 @@
+
+/* GENERAL CSS */
+
+body {
+    background-color: white;
+    color: black;
+    font-family: "Times New Roman", serif;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* TABLE DESIGN */
+
+table {
+    width: 90%;
+    max-width: 950px;
+    margin: 40px auto;
+    border: 1px solid #6da0e9;
+    border-collapse: collapse;
+}
+
+td {
+    border: none;
+    vertical-align: top;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+td:first-child {
+    background-color: #9fc0eb;
+    border-right: 1px solid #5993e6;
+    padding-top: 100px;
+}
+
+td:last-child {
+    background-color: white;
+}
+
+
+/* HEADING */
+
+h3 {
+    font-size: 32px;
+    margin-top: 0;
+}
+
+
+/* LABEL */
+
+label {
+    font-size: 17px;
+}
+
+
+/* INPUT DESIGN */
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="tel"],
+input[type="password"],
+input[type="file"] {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #b8c4d6;
+    box-sizing: border-box;
+    font-size: 15px;
+}
+
+
+/* SUBMIT BUTTON */
+
+input[type="submit"] {
+    padding: 8px 15px;
+    background-color: #efefef;
+    border: 1px solid #767676;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #043e81;
+    color: white;
+}
+
+
+/* REQUIRED STAR */
+
+.star {
+    color: red;
+}
+
+
+/* PHP AND JAVASCRIPT ERROR */
+
+.error {
+    color: red;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+
+/* SUCCESS MESSAGE */
+
+#message {
+    color: green;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+
+/* LINKS */
+
+a {
+    color: #043e81;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
