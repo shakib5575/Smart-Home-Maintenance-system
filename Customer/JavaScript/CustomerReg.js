@@ -1,5 +1,5 @@
 
-function validationForm(e){
+function validationForm(){
     let fname=document.getElementById("fname").value;
     let lname = document.getElementById("lname").value;
     let email = document.getElementById("email").value;

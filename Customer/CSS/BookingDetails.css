@@ -1,0 +1,381 @@
+/* GENERAL CSS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f3f7;
+    display: flex;
+}
+
+
+/* SIDEBAR SECTION */
+
+.sidebar {
+    width: 240px;
+    min-height: 100vh;
+    background-color: #043e81;
+    color: white;
+    padding: 25px 15px;
+    position: fixed;
+}
+
+.logo {
+    text-align: center;
+    padding: 10px;
+}
+
+.logo h2 {
+    margin-bottom: 5px;
+}
+
+.logo p {
+    font-size: 13px;
+    color: #cbefeb;
+}
+
+.sidebar hr {
+    border: none;
+    border-top: 1px solid #afc5de;
+    margin: 20px 0;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    padding: 13px;
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+.menu a:hover,
+.menu a.active {
+    background-color: #afc5de;
+    color: #043e81;
+}
+
+
+/* MAIN CONTAINER */
+
+.main-container {
+    width: calc(100% - 240px);
+    margin-left: 240px;
+    padding: 20px;
+}
+
+
+/* HEADER SECTION */
+
+.header {
+    background-color: white;
+    padding: 18px 25px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    color: #043e81;
+}
+
+.profile {
+    background-color: #e1f1e5;
+    padding: 10px 15px;
+    border-radius: 7px;
+}
+
+
+/* WELCOME SECTION */
+
+.welcome-section {
+    background-color: #afc5de;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    color: #043e81;
+}
+
+.welcome-section h2 {
+    margin-bottom: 10px;
+}
+
+.welcome-section p {
+    color: #222;
+    line-height: 1.5;
+}
+
+
+/* BOOKING INFORMATION SECTION */
+
+.booking-section {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.section-heading h2 {
+    color: #043e81;
+}
+
+.status {
+    padding: 7px 12px;
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+.progress {
+    background-color: #fff0d6;
+    color: #b7791f;
+}
+
+
+/* DETAILS CONTAINER */
+
+.details-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.details-box {
+    background-color: #f0f3f7;
+    padding: 15px;
+    border-radius: 7px;
+}
+
+.details-box h3 {
+    color: #043e81;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.details-box p {
+    color: #444;
+    font-size: 14px;
+}
+
+
+/* DESCRIPTION SECTION */
+
+.description-box {
+    background-color: #e1f1e5;
+    padding: 15px;
+    border-radius: 7px;
+    margin-top: 15px;
+}
+
+.description-box h3 {
+    color: #043e81;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.description-box p {
+    color: #444;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+
+/* TRACKING SECTION */
+
+.tracking-section {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.tracking-section h2 {
+    color: #043e81;
+    margin-bottom: 10px;
+}
+
+.tracking-description {
+    color: #555;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+
+/* TRACKING STEPS */
+
+.tracking-container {
+    padding-left: 10px;
+}
+
+.tracking-step {
+    display: flex;
+    gap: 15px;
+    position: relative;
+    padding-bottom: 25px;
+}
+
+.tracking-icon {
+    width: 35px;
+    height: 35px;
+    min-width: 35px;
+    background-color: #ddd;
+    color: #555;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+.completed-step .tracking-icon {
+    background-color: #299b62;
+    color: white;
+}
+
+.current-step .tracking-icon {
+    background-color: #043e81;
+    color: white;
+}
+
+.tracking-info h3 {
+    color: #043e81;
+    font-size: 15px;
+    margin-bottom: 7px;
+}
+
+.tracking-info p {
+    color: #555;
+    font-size: 13px;
+    margin-bottom: 7px;
+    line-height: 1.5;
+}
+
+.tracking-info span {
+    color: #777;
+    font-size: 12px;
+}
+
+
+/* BACK BUTTON */
+
+.back-section {
+    margin-bottom: 20px;
+}
+
+.back-button {
+    display: inline-block;
+    background-color: #043e81;
+    color: white;
+    text-decoration: none;
+    padding: 11px 18px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.back-button:hover {
+    background-color: #afc5de;
+    color: #043e81;
+}
+
+.delete-button {
+    display: inline-block;
+    background-color: #dc3545;
+    color: white;
+    padding: 11px 18px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+.delete-button:hover {
+    background-color: #b52a37;
+}
+
+
+/* FOOTER SECTION */
+
+.footer {
+    text-align: center;
+    padding: 18px;
+    color: #555;
+    font-size: 13px;
+}
+
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 650px) {
+
+    body {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-height: auto;
+        position: static;
+        padding: 15px;
+    }
+
+    .menu {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .menu a {
+        font-size: 12px;
+        padding: 9px;
+    }
+
+    .main-container {
+        width: 100%;
+        margin-left: 0;
+        padding: 12px;
+    }
+
+    .header {
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .header h2 {
+        font-size: 18px;
+    }
+
+    .welcome-section {
+        padding: 18px;
+    }
+
+    .booking-section,
+    .tracking-section {
+        padding: 18px 12px;
+    }
+
+    .details-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .section-heading h2,
+    .tracking-section h2 {
+        font-size: 18px;
+    }
+
+}
+
