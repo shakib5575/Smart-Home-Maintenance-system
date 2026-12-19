@@ -1,0 +1,45 @@
+<?php
+
+if (session_status() === PHP_SESSION_NONE) {
+
+    ini_set("session.use_strict_mode", 1);
+
+    session_set_cookie_params([
+        "lifetime" => 0,
+        "path" => "/",
+        "domain" => "",
+        "secure" => !empty($_SERVER["HTTPS"]) && $_SERVER["HTTPS"] !== "off",
+        "httponly" => true,
+        "samesite" => "Lax"
+    ]);
+
+    session_start();
+}
+
+// Clear all session variables
+$_SESSION = [];
+
+// Delete the session cookie
+if (ini_get("session.use_cookies")) {
+
+    $params = session_get_cookie_params();
+
+    setcookie(
+        session_name(),
+        "",
+        time() - 42000,
+        $params["path"],
+        $params["domain"],
+        $params["secure"],
+        $params["httponly"]
+    );
+}
+
+// Destroy the session
+session_destroy();
+
+// Redirect to login page
+header("Location: ../view/Login.php");
+exit();
+
+?>
