@@ -1,0 +1,437 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f1f5f9;
+}
+
+
+/* Main Layout */
+
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+
+/* Sidebar */
+
+.sidebar {
+    width: 240px;
+    background-color: #064568;
+    color: white;
+    padding: 25px 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.logo {
+    text-align: center;
+    padding-bottom: 35px;
+    border-bottom: 1px solid #39718d;
+}
+
+.logo h2 {
+    font-size: 27px;
+    margin-bottom: 5px;
+}
+
+.logo p {
+    font-size: 12px;
+    color: #c8e4f2;
+}
+
+.menu {
+    margin-top: 30px;
+}
+
+.menu a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 14px 15px;
+    margin-bottom: 10px;
+    border-radius: 7px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.menu a span {
+    margin-right: 12px;
+    font-size: 18px;
+}
+
+.menu a:hover,
+.menu a.active {
+    background-color: #1681bd;
+}
+
+
+/* Logout */
+
+
+/* Logout */
+
+#logoutMessage {
+    margin-top: auto;
+    margin-bottom: 10px;
+}
+
+.logout {
+    display: block;
+    padding: 13px 15px;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    background-color: #0a3852;
+    text-align: center;
+}
+
+.logout:hover {
+    background-color: #c0392b;
+}
+
+
+/* Logout Confirmation */
+
+.logout-box {
+    background-color: white;
+    color: #333;
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.logout-box p {
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.logout-box button {
+    padding: 7px 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 3px;
+}
+
+#confirmLogout {
+    background-color: #1681bd;
+    color: white;
+}
+
+#cancelLogout {
+    background-color: #ddd;
+    color: #333;
+}
+
+
+
+/* Main Content */
+
+.main-content {
+    flex: 1;
+    padding: 30px;
+    min-width: 0;
+}
+
+
+/* Topbar */
+
+.topbar {
+    background-color: white;
+    padding: 18px 25px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.topbar h2 {
+    color: #064568;
+    font-size: 23px;
+}
+
+.topbar p {
+    color: #777;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.provider-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 14px;
+    color: #333;
+}
+
+.profile-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #0875a8;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+
+/* Page Heading */
+
+.page-heading {
+    margin: 30px 0 25px;
+}
+
+.page-heading h1 {
+    color: #183b50;
+    font-size: 26px;
+}
+
+.page-heading p {
+    color: #777;
+    margin-top: 8px;
+}
+
+
+/* Details Container */
+
+.details-container {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+}
+
+
+/* Details Header */
+
+.details-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 22px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.details-header h3 {
+    color: #183b50;
+    font-size: 21px;
+}
+
+.details-header p {
+    color: #888;
+    font-size: 13px;
+    margin-top: 7px;
+}
+
+.status {
+    background-color: #e5eaf0;
+    color: #555;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+/* Details Section */
+
+.details-section {
+    padding: 25px 0;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.details-section h4 {
+    color: #064568;
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+
+/* Details Grid */
+
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.detail-item label {
+    display: block;
+    color: #888;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.detail-item p {
+    color: #34495e;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+
+/* Address */
+
+.address-box {
+    background-color: #f1f6fa;
+    padding: 17px;
+    border-radius: 7px;
+    color: #555;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* Description */
+
+.description-box {
+    background-color: #f1f6fa;
+    padding: 18px;
+    border-radius: 7px;
+    color: #555;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* Progress */
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    color: #555;
+    font-size: 14px;
+}
+
+.progress-info strong {
+    color: #0875b5;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 12px;
+    background-color: #e9eef2;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 0%;
+    height: 100%;
+    background-color: #0875b5;
+    border-radius: 10px;
+}
+
+
+/* Message */
+
+#detailsMessage {
+    margin-top: 20px;
+    color: #064568;
+    font-size: 14px;
+}
+
+
+/* Buttons */
+
+.button-group {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.update-btn {
+    background-color: #0875b5;
+    color: white;
+    text-decoration: none;
+    padding: 13px 22px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.update-btn:hover {
+    background-color: #064568;
+}
+
+.back-btn {
+    background-color: #e5eaf0;
+    color: #444;
+    text-decoration: none;
+    padding: 13px 22px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.back-btn:hover {
+    background-color: #d1d8df;
+}
+
+
+/* Responsive */
+
+@media (max-width: 900px) {
+
+    .sidebar {
+        width: 190px;
+    }
+
+    .main-content {
+        padding: 20px;
+    }
+
+    .details-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .dashboard-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+
+    .menu {
+        margin-top: 15px;
+    }
+
+    .logout {
+        margin-top: 15px;
+    }
+
+    .main-content {
+        padding: 15px;
+    }
+
+    .topbar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .details-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .details-container {
+        padding: 20px;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+
+}
